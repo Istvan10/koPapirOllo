@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kő - papír - olló</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="urlapDoboz">
+        <h1>Kő - papír - Olló</h1>
+        <form id="form">
+            <label for="jatekosNev">Játékos név:</label><br>
+            <input type="text" id="jatekosNev" name="jatekosNev" placeholder="8-20 betű"><br><br>
+
+            <label for="email">E-mail cím:</label><br>
+            <input type="text" id="email" name="email" placeholder="pelda@pelda.hu"><br><br>
+
+            <button type="button" onclick="regisztracio()">Regisztráció</button>
+            <button type="button" onclick="belepes()">Belépés</button>
+        </form>
+        <p id="uzenet"></p>
+    </div>
+
+
+    <div id="container">
+        <div>
+            <h1>Kő - papír - Olló</h1>
+            <p id="udvozles"></p>
+        </div>
+
+        <div>
+            <h2>Válassz!</h2>
+        </div>
+
+        <div id="kepek">
+            <img src="image/ko.png" alt="Kő" id="ko" onclick="jatek('ko')">
+            <img src="image/papir.png" alt="Papír" id="papir" onclick="jatek('papir')">
+            <img src="image/ollo.png" alt="Olló" id="ollo" onclick="jatek('ollo')">
+        </div>
+
+        <div>
+            <h2>Gép választása</h2>
+            <img src="image/ollo.png" alt="Gép választása" id="gepValasztasKep">
+        </div>
+
+        <div>
+            <h1 id="eredmenyH1">Eredmény: </h1>
+        </div>
+
+        <div id="pontok">
+            <h3 id="jatekosPontCim">Te pontod</h3>
+            <p id="jatekosPont">0</p>
+            <h3>Gép pontja</h3>
+            <p id="gepPont">0</p>
+        </div>
+
+        <div>
+            <button type="button" onclick="ujrakezdes()">Újrakezdés</button>
+            <button type="button" onclick="kijelentkezes()">Kijelentkezés</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
