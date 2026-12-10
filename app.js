@@ -1,6 +1,4 @@
-let felhasznalok = [
-    { nev: "superadmin", email: "superadmin@admin.hu", nyeresSzam: 0 }
-]
+
 
 let jatekosPont = 0
 let gepPont = 0
