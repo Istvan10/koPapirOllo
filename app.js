@@ -1,4 +1,6 @@
-
+let felhasznalok = [
+    { nev: "superadmin", email: "superadmin@admin.hu", nyeresSzam: 0 }
+]
 
 let jatekosPont = 0
 let gepPont = 0
@@ -28,7 +30,7 @@ function regisztracio(){
     let nev = document.getElementById("jatekosNev").value
     let email = document.getElementById("email").value
 
-    if(!ellenorzes(nev, email)){
+    if(ellenorzes(nev, email) == false){
         return
     }
 
@@ -53,7 +55,7 @@ function belepes(){
     let nev = document.getElementById("jatekosNev").value
     let email = document.getElementById("email").value
 
-    if(!ellenorzes(nev, email)){
+    if(ellenorzes(nev, email) == false){
         return
     }
 
