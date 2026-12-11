@@ -72,7 +72,7 @@ function belepes(){
     }
 
     jatekosNev = nev
-    document.getElementById("urlapDoboz").style.display = "none"
+    document.getElementById("urlapContainer").style.display = "none"
     document.getElementById("container").style.display = "block"
     document.getElementById("jatekosPontCim").innerHTML = jatekosNev + " pontja"
     document.getElementById("udvozles").innerHTML = "Szia " + jatekosNev + "! Győzelmeid: " + felhasznalok[jatekosIndex].nyeresSzam
@@ -142,7 +142,7 @@ function ujrakezdes(){
 
 function kijelentkezes(){
     document.getElementById("container").style.display = "none"
-    document.getElementById("urlapDoboz").style.display = "block"
+    document.getElementById("urlapContainer").style.display = "block"
     document.getElementById("jatekosNev").value = ""
     document.getElementById("email").value = ""
     document.getElementById("uzenet").innerHTML = ""
