@@ -14,11 +14,11 @@ function ellenorzes(nev, email){
     let nevMinta = /^[a-zA-ZáéíóöőúüűÁÉÍÓÖŐÚÜŰ]{8,20}$/
     let emailMinta = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/
 
-    if(!nevMinta.test(nev)){
+    if(nevMinta.test(nev) == false){
         document.getElementById("uzenet").innerHTML = "A név csak betű lehet, 8-20 karakter!"
         return false
     }
-    if(!emailMinta.test(email)){
+    if(emailMinta.test(email) == false){
         document.getElementById("uzenet").innerHTML = "Hibás e-mail formátum!"
         return false
     }
